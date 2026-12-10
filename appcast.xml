@@ -1,5 +1,31 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Sheltie</title><item>
+            <title>0.2.0-beta.5</title>
+            <pubDate>Thu, 10 Dec 2026 21:18:41 +0000</pubDate>
+            <link>https://github.com/sheltie-app/sheltie/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>0.2.0b5</sparkle:version>
+            <sparkle:shortVersionString>0.2.0-beta.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown">## 0.2.0-beta.5 (2026-12-10)
+
+
+### Features
+
+* **distribution:** Signed release builds with a Developer ID and notarized them with Apple
+
+
+### Fixes
+
+* Fixed maximized session windows shrinking when selected in the connection manager
+* Fixed multi-monitor layout mapping
+* **updates:** Fixed release notes rendering in update dialogs
+* **updates:** Fixed update dialogs to show the installed beta version
+</description>
+            <enclosure url="https://github.com/sheltie-app/sheltie/releases/download/v0.2.0-beta.5/Sheltie-0.2.0-beta.5-macos26-arm64.dmg" length="34661159" type="application/octet-stream" sparkle:edSignature="Nly0ADBCYO4uavqLPUruUqQcWx1AOpYZWUfmywuNd3wS0VKPDMxUtV96RFXSXuN7pkoOKCaJV3mUSdEWNxWZBQ==" />
+        </item>
+    <item>
             <title>0.2.0</title>
             <pubDate>Fri, 13 Nov 2026 07:18:25 +0000</pubDate>
             <link>https://github.com/sheltie-app/sheltie/releases</link>
